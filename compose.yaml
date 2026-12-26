@@ -9,7 +9,7 @@ services:
       - 'POSTGRES_USER=vigil'
       - 'POSTGRES_PASSWORD=vigil'
     ports:
-      - '${POSTGRES_HOST_PORT:-55433}:5432'
+      - '${POSTGRES_HOST_PORT:-5433}:5432'
     volumes:
       - 'pgdata:/var/lib/postgresql'
     healthcheck:
