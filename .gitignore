@@ -1,0 +1,21 @@
+# Gradle / Java
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+*.class
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.vs/
+out/
+
+# Frontend
+web/node_modules/
+web/dist/
+
+# Local env
+.env
+.DS_Store
